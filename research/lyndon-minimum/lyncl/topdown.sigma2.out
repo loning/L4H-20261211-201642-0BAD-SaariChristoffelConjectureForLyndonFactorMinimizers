@@ -1,0 +1,35 @@
+k=2 size=2 maxlen=1 pairs_tested=1
+k=3 size=3 maxlen=2 pairs_tested=2
+k=4 size=5 maxlen=3 pairs_tested=5
+k=5 size=9 maxlen=5 pairs_tested=15
+k=6 size=18 maxlen=8 pairs_tested=51
+k=7 size=38 maxlen=13 pairs_tested=204
+k=8 size=87 maxlen=21 pairs_tested=907
+top-down sigma=2 kmax=8 length=28 pairs=134 lyndon_pairs=134 min_L=11
+sigma=2 n=1 min=1
+sigma=2 n=2 min=3
+sigma=2 n=3 min=4
+sigma=2 n=4 min=5
+sigma=2 n=5 min=5
+sigma=2 n=6 min=7
+sigma=2 n=7 min=6
+sigma=2 n=8 min=6
+sigma=2 n=9 min=7
+sigma=2 n=10 min=7
+sigma=2 n=11 min=7
+sigma=2 n=12 min=7
+sigma=2 n=13 min=7
+sigma=2 n=14 min=8
+sigma=2 n=15 min=8
+sigma=2 n=16 min=8
+sigma=2 n=17 min=8
+sigma=2 n=18 min=8
+sigma=2 n=19 min=8
+sigma=2 n=20 none (every Lyndon word has L > 8)
+sigma=2 n=21 min=8
+sigma=2 n=22 none (every Lyndon word has L > 8)
+sigma=2 n=23 none (every Lyndon word has L > 8)
+sigma=2 n=24 none (every Lyndon word has L > 8)
+sigma=2 n=25 none (every Lyndon word has L > 8)
+sigma=2 n=26 none (every Lyndon word has L > 8)
+sigma=2 n=27 none (every Lyndon word has L > 8)

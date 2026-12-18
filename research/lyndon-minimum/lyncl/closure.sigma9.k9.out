@@ -1,0 +1,37 @@
+k=2 size=9 maxlen=1 pairs_tested=36
+k=3 size=45 maxlen=2 pairs_tested=72
+k=4 size=117 maxlen=3 pairs_tested=1062
+k=5 size=345 maxlen=5 pairs_tested=7848
+k=6 size=1089 maxlen=8 pairs_tested=67188
+k=7 size=3279 maxlen=13 pairs_tested=659604
+k=8 size=10545 maxlen=21 pairs_tested=6033885
+k=9 size=32805 maxlen=27 pairs_tested=60609657
+sigma=9 n=1 min=1
+sigma=9 n=2 min=3
+sigma=9 n=3 min=4
+sigma=9 n=4 min=5
+sigma=9 n=5 min=5
+sigma=9 n=6 min=7
+sigma=9 n=7 min=6
+sigma=9 n=8 min=6
+sigma=9 n=9 min=7
+sigma=9 n=10 min=7
+sigma=9 n=11 min=7
+sigma=9 n=12 min=7
+sigma=9 n=13 min=7
+sigma=9 n=14 min=8
+sigma=9 n=15 min=8
+sigma=9 n=16 min=8
+sigma=9 n=17 min=8
+sigma=9 n=18 min=8
+sigma=9 n=19 min=8
+sigma=9 n=20 min=9
+sigma=9 n=21 min=8
+sigma=9 n=22 min=9
+sigma=9 n=23 min=9
+sigma=9 n=24 min=9
+sigma=9 n=25 min=9
+sigma=9 n=26 min=9
+sigma=9 n=27 min=9
+sigma=9 n=28 none (every Lyndon word has L > 9)
+./lyncl/target/release/lyncl 9 9 28  50.72s user 0.04s system 99% cpu 50.943 total
